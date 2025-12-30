@@ -36,4 +36,35 @@ namespace PracticeGit
             // it into other sub-objects.
         }
     }
+
+
+    class Programs
+    {
+        static void Main(string[] args)
+        {
+            Greeter myGreeter = new Greeter();
+            
+            myGreeter.SetUser("Developer");
+            myGreeter.SayHello();
+
+            // This follows the Law of Demeter because we are talking 
+            // directly to our 'myGreeter' object, not reaching through 
+            // it into other sub-objects.
+        }
+    }
+
+     class Programsss
+    {
+        static void Main(string[] args)
+        {
+            Greeter myGreeter = new Greeter();
+            
+            myGreeter.SetUser("Developer");
+            myGreeter.SayHello();
+
+            // This follows the Law of Demeter because we are talking 
+            // directly to our 'myGreeter' object, not reaching through 
+            // it into other sub-objects.
+        }
+    }
 }
